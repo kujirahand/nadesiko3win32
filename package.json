@@ -36,6 +36,6 @@
   "homepage": "https://github.com/kujirahand/nadesiko3win32#readme",
   "dependencies": {
     "nadesiko3": "^3.7.2",
-    "npm-check-updates": "^17.1.11"
+    "npm-check-updates": "^23.1.1"
   }
 }
