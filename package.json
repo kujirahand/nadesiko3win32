@@ -5,11 +5,10 @@
   "main": "node_modules/nadesiko3/src/index.mjs",
   "bin": {
     "cnako3": "node node_modules/nadesiko3/src/cnako3.mjs",
-    "nako3server": "node node_modules/nadesiko3/src/nako3server.mjs",
-    "nako3edit": "node node_modules/nadesiko3/tools/nako3edit/index.mjs"
+    "nako3server": "node node_modules/nadesiko3/src/nako3server.mjs"
   },
   "scripts": {
-    "start": "start.exe",
+    "start": "launcher.exe",
     "check_new_version": "cnako3 tools/check_new_version.nako3"
   },
   "repository": {
@@ -26,7 +25,7 @@
   "files": [
     "bin",
     "setup",
-    "plug-ins"
+    "launcher.nako3"
   ],
   "author": "kujirahand",
   "license": "MIT",
