@@ -8,7 +8,7 @@
     "nako3server": "node node_modules/nadesiko3/src/nako3server.mjs"
   },
   "scripts": {
-    "start": "launcher.exe",
+    "start": "start.exe",
     "check_new_version": "cnako3 tools/check_new_version.nako3"
   },
   "repository": {

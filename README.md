@@ -17,11 +17,11 @@
 
 [Node.js 公式サイト](https://nodejs.org/en/download)から Windows 用の LTS 版をインストールしてください。新しいコマンドプロンプトで `node --version` と `npm --version` が実行できることを確認します。Node.js の更新は、公式サイトから同じ LTS 系列の最新パッチ版を入手して行えます。
 
-[リリースページ](https://github.com/kujirahand/nadesiko3win32/releases)から、`launcher.exe` を含む Windows 用の配布 ZIP を入手してください。ソース ZIP または Git のチェックアウトから起動する場合は、[開発ドキュメント](dev-docs/README.md)の手順でランチャーをビルドしてください。
+[リリースページ](https://github.com/kujirahand/nadesiko3win32/releases)から、`start.exe` を含む Windows 用の配布 ZIP を入手してください。ソース ZIP または Git のチェックアウトから起動する場合は、[開発ドキュメント](dev-docs/README.md)の手順でランチャーをビルドしてください。
 
 ### (2) セットアップしよう
 
-ZIP を展開し、`launcher.exe` をダブルクリックします。Web版などの Node.js を使う機能を初めて選ぶと、同梱の依存モジュールが展開されます。Node.js または npm が見つからない場合は、LTS 版の公式ダウンロードページを開けます。PC版ランタイムの案内は Node.js をインストールする前でも利用できます。ランチャーの表示には Microsoft Edge WebView2 Runtime が必要です。
+ZIP を展開し、`start.exe` をダブルクリックします。Web版などの Node.js を使う機能を初めて選ぶと、同梱の依存モジュールが展開されます。Node.js または npm が見つからない場合は、LTS 版の公式ダウンロードページを開けます。PC版ランタイムの案内は Node.js をインストールする前でも利用できます。ランチャーの表示には Microsoft Edge WebView2 Runtime が必要です。
 
 ### (3) 実行しよう
 

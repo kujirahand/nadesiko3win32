@@ -15,4 +15,4 @@
 .\setup\build-launcher.bat
 ```
 
-`gonako-gui.exe` が PATH にない場合は、第1引数にその実行ファイルのパスを渡します。生成される `launcher.exe` は Git の管理対象外です。リリース時は、生成したランチャーを `bin` と `setup` がある階層に置いた Windows 用 ZIP をリリースに添付してください。
+`gonako-gui.exe` が PATH にない場合は、第1引数にその実行ファイルのパスを渡します。生成される `start.exe` は Git の管理対象外です。リリース時は、生成したランチャーを `bin` と `setup` がある階層に置いた Windows 用 ZIP をリリースに添付してください。
