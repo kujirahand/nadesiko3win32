@@ -1,14 +1,19 @@
 @echo off
-cd /d "%~dp0.." || exit /b 1
-echo --- 現在のバージョンを確認します ---
-cmd.exe /c node_modules\.bin\cnako3 -e "「なでしこのバージョン: {ナデシコバージョン}」を表示"
-echo --- なでしこをアップデートします ---
-cmd.exe /c npm.cmd install npm-check-updates
-echo --- 最新版を確認します ---
-cmd.exe /c .\node_modules\.bin\ncu -u
-echo --- 必要ならインストールします ---
-cmd.exe /c npm.cmd install
-echo --- アップデート後のバージョンを確認します ---
-cmd.exe /c node_modules\.bin\cnako3 -e "「なでしこのバージョン: {ナデシコバージョン}」を表示"
-echo --- 作業完了です ---
+setlocal
+cd /d "%~dp0.." || goto :failed
+
+echo --- 現在のバージョン ---
+call "bin\cnako3.bat" --version || goto :failed
+
+echo --- なでしこ3を更新します ---
+call npm.cmd install nadesiko3@latest || goto :failed
+
+echo --- 更新後のバージョン ---
+call "bin\cnako3.bat" --version || goto :failed
 pause
+exit /b 0
+
+:failed
+echo --- なでしこ3の更新に失敗しました。上のエラーを確認してください。 ---
+pause
+exit /b 1
