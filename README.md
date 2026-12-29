@@ -9,6 +9,10 @@
 - [なでしこのWebサイト](https://nadesi.com/top/)
 - [なでしこ3のリポジトリ](https://github.com/kujirahand/nadesiko3)
 
+現在、PC版のなでしこ3は、このリポジトリではなく、こちらのGo実装版が推奨されています。
+
+- [なでしこ3(Go実装版)のリポジトリ](https://github.com/kujirahand/nadesiko3go)
+
 ## 本ツールについて
 
 本ツールは、なでしこ3のWeb版やNode.js版のコマンドをWindowsで使うためのパッケージです。ランチャーはなでしこ3 Go版の `gonako-gui` で作成しています。
